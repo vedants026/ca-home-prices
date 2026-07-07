@@ -37,5 +37,6 @@ ca-home-prices/
   ├── feature_engineering.py
   ├── main.py
   ├── train_model.py
+  ├── housing.csv
   └── README.md
 </pre>
